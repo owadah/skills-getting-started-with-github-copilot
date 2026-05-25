@@ -38,6 +38,42 @@ activities = {
         "schedule": "Mondays, Wednesdays, Fridays, 2:00 PM - 3:00 PM",
         "max_participants": 30,
         "participants": ["john@mergington.edu", "olivia@mergington.edu"]
+    },
+    "Basketball Team": {
+        "description": "Team practices and friendly matches for basketball players",
+        "schedule": "Tuesdays and Thursdays, 4:00 PM - 5:30 PM",
+        "max_participants": 18,
+        "participants": ["maya@mergington.edu", "alex@mergington.edu"]
+    },
+    "Soccer Club": {
+        "description": "Join the school soccer club for drills, fitness, and weekend games",
+        "schedule": "Wednesdays and Fridays, 4:00 PM - 6:00 PM",
+        "max_participants": 22,
+        "participants": ["nina@mergington.edu", "luis@mergington.edu"]
+    },
+    "Art Studio": {
+        "description": "Explore painting, drawing, and creative design projects",
+        "schedule": "Mondays and Wednesdays, 3:30 PM - 5:00 PM",
+        "max_participants": 16,
+        "participants": ["sophia@mergington.edu", "noah@mergington.edu"]
+    },
+    "Drama Club": {
+        "description": "Practice acting, stagecraft, and put on school plays",
+        "schedule": "Tuesdays and Thursdays, 3:30 PM - 5:30 PM",
+        "max_participants": 20,
+        "participants": ["emma@mergington.edu", "liam@mergington.edu"]
+    },
+    "Science Olympiad": {
+        "description": "Prepare for science competitions with experiments and team problem solving",
+        "schedule": "Fridays, 2:30 PM - 4:30 PM",
+        "max_participants": 15,
+        "participants": ["ava@mergington.edu", "mason@mergington.edu"]
+    },
+    "Debate Team": {
+        "description": "Research topics, practice public speaking, and compete in debates",
+        "schedule": "Wednesdays, 3:30 PM - 5:00 PM",
+        "max_participants": 14,
+        "participants": ["isla@mergington.edu", "ethan@mergington.edu"]
     }
 }
 
